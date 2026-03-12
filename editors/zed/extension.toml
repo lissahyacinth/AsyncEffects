@@ -1,0 +1,10 @@
+id = "async-effects"
+name = "AsyncEffects"
+version = "0.0.1"
+schema_version = 1
+authors = ["Lissa"]
+description = "Effect annotations for Python async code"
+
+[language_servers.async-effects]
+name = "async-effects"
+languages = ["Python"]

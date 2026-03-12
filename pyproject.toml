@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "async-effects"
+version = "0.1.0"
+description = "Standalone LSP server that infers and displays effect annotations for Python async code"
+requires-python = ">=3.13"
+dependencies = [
+    "pygls",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[project.scripts]
+async-effects = "async_effects.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/async_effects"]
